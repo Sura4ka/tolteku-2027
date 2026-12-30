@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Новогодний сюрприз 2027 — Для Толтека</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(circle at 50% 15%,#261d14 0%,#0b0806 85%);color:#f7f1e3;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;min-height:100vh;display:flex;justify-content:center;align-items:center;padding:18px;position:relative;overflow-x:hidden}
+body::before,body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(2px 2px at 40px 60px,#f7e5b4 50%,transparent 0),radial-gradient(2.5px 2.5px at 140px 180px,#e3c376 50%,transparent 0),radial-gradient(1.5px 1.5px at 260px 90px,#fff2cc 50%,transparent 0),radial-gradient(2px 2px at 340px 240px,#e3c376 50%,transparent 0);background-size:400px 400px;animation:snow 14s linear infinite}
+body::after{background-size:280px 280px;opacity:.6;animation-duration:21s;animation-delay:-7s}
+@keyframes snow{from{background-position:0 0}to{background-position:40px 400px}}
+.triptych{width:100%;max-width:520px;background:#140f0b;border:2px solid #c9a24b;box-shadow:0 0 60px rgba(0,0,0,.95),inset 0 0 25px rgba(181,141,61,.15);border-radius:14px;padding:34px 24px;text-align:center;position:relative;z-index:1}
+.triptych::before{content:'';position:absolute;inset:7px;border:1px solid rgba(201,162,75,.35);border-radius:9px;pointer-events:none}
+.sym{font-size:20px;color:#e3c376;margin-bottom:8px;letter-spacing:6px;animation:glow 3s infinite ease-in-out}
+@keyframes glow{0%,100%{opacity:.75}50%{opacity:1;text-shadow:0 0 12px rgba(227,195,118,.8)}}
+.tag{font-size:11.5px;text-transform:uppercase;letter-spacing:2.2px;color:#e3c376;margin-bottom:10px;display:block;font-weight:600}
+h1,h2{font-family:Georgia,serif;color:#fff2cc;margin-bottom:14px;line-height:1.25;font-weight:700}
+h1{font-size:29px}h2{font-size:23px}
+p{font-size:15.5px;line-height:1.65;color:#ede4d3;margin-bottom:22px}
+.btn{display:block;width:100%;padding:16px 18px;background:linear-gradient(135deg,#b58d3d,#ebd086,#9c752b);color:#120d08;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:1.6px;border-radius:8px;cursor:pointer;user-select:none}
+.opt{display:block;width:100%;text-align:left;padding:15px 16px;margin-bottom:12px;background:#1d1610;border:1px solid rgba(201,162,75,.45);border-radius:8px;color:#faf5eb;font-size:15px;line-height:1.48;cursor:pointer;user-select:none}
+.opt:hover{background:#2b2017;border-color:#ebd086}
+.opt.err{border-color:#cf4a4a;background:#2e1414}
+.opt span{color:#e3c376;margin-right:8px;font-weight:bold}
+.hint{font-size:13.5px;color:#ff9e9e;min-height:20px;margin-top:6px;font-style:italic}
+.scr{display:none}.scr.act{display:block;animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.card{background:#1c150f;border:1px solid #d4af5a;border-radius:10px;padding:20px 18px;margin:16px 0 22px;text-align:left}
+.clabel{font-size:11px;text-transform:uppercase;letter-spacing:1.8px;color:#e3c376;margin-bottom:6px;font-weight:600}
+.ctitle{font-family:Georgia,serif;font-size:21px;font-weight:700;color:#fff7e0;margin-bottom:12px;line-height:1.25}
+.cinfo{font-size:14.5px;line-height:1.7;border-top:1px dashed rgba(201,162,75,.45);padding-top:12px;color:#f0e7d8}
+.cinfo strong{color:#ffe8a3}
+.mob-warn{display:none}
+@media(max-width:768px){.triptych{display:none}.mob-warn{display:block}}
+</style>
+</head>
+<body>
+<div class="triptych mob-warn">
+<div class="sym">✦ ⚠ ✦</div>
+<span class="tag">Требуется широкий формат</span>
+<h2>Портал закрыт для телефона</h2>
+<p>Этот новогодний артефакт требует полного погружения и широкого полотна. Перешли ссылку на компьютер и открой её там, чтобы войти внутрь.</p>
+<div class="btn" onclick="copyUrl(this)">Скопировать ссылку для ПК</div>
+</div>
+<div class="triptych">
+<div class="scr act" id="s1">
+<div class="sym">❄ ◈ ❄</div>
+<span class="tag">С Новым 2027 годом!</span>
+<h1>С Новым годом, Толтек!</h1>
+<p>Пусть этот год будет тёплым, светлым и полным живого вдохновения, новых открытий и наших общих счастливых моментов. Я подготовила для тебя особенный новогодний сюрприз — нажми кнопку ниже, чтобы начать путь к разгадке ♥</p>
+<div class="btn" onclick="go(2)">Открыть портал</div>
+</div>
+<div class="scr" id="s2">
+<div class="sym">✦ I / V ✦</div>
+<span class="tag">Ступень I • Разрушение декораций</span>
+<h2>Когда рушатся привычные опоры</h2>
+<p>Привычная реальность держится на удобных декорациях. По Ницше, первый шаг к подлинности — позволить этим декорациям рухнуть. Что остаётся, когда внешние опоры исчезают?</p>
+<div class="opt" onclick="wrong(this,'h1','Новые готовые правила — это лишь смена одних декораций на другие.')"><span>◈</span> Новый свод правил, который быстро заменяет старый</div>
+<div class="opt" onclick="go(3)"><span>◈</span> Тишина и пустота, в которой человек впервые остаётся наедине с самим собой</div>
+<div class="opt" onclick="wrong(this,'h1','По Ницше, крушение иллюзий приносит не покой, а испытание одиночеством.')"><span>◈</span> Полное спокойствие и уверенность в завтрашнем дне</div>
+<p class="hint" id="h1"></p>
+</div>
+<div class="scr" id="s3">
+<div class="sym">✦ II / V ✦</div>
+<span class="tag">Ступень II • Тревога свободы</span>
+<h2>Взгляд в собственную глубину</h2>
+<p>Остаться наедине с этой пустотой страшно — Эрих Фромм называл это «бегством от свободы». Большинство спешит вернуться обратно в толпу и чужие шаблоны. Что делает тот, кто решается не убегать?</p>
+<div class="opt" onclick="wrong(this,'h2','Внешняя суета — это как раз способ заглушить тревогу свободы.')"><span>◈</span> Заполняет пустоту внешней суетой и привычными ролями</div>
+<div class="opt" onclick="wrong(this,'h2','Изоляция без внутреннего поиска лишь усиливает отчуждение.')"><span>◈</span> Окончательно отворачивается от людей и закрывается от мира</div>
+<div class="opt" onclick="go(4)"><span>◈</span> Начинает вглядываться вглубь себя — туда, куда обычно боятся смотреть</div>
+<p class="hint" id="h2"></p>
+</div>
+<div class="scr" id="s4">
+<div class="sym">✦ III / V ✦</div>
+<span class="tag">Ступень III • Встреча с Тенью</span>
+<h2>То, что скрыто за порогом</h2>
+<p>Вглядываясь в эту глубину, человек неизбежно сталкивается с тем, что Карл Густав Юнг назвал «Тенью» — вытесненными страхами, тёмными импульсами и непринятой частью себя. Почему эту встречу невозможно обойти?</p>
+<div class="opt" onclick="go(5)"><span>◈</span> Потому что всё, что мы отказываемся признать внутри, обретает над нами власть извне и начинает проецироваться на весь окружающий мир</div>
+<div class="opt" onclick="wrong(this,'h3','Подавленная Тень не исчезает — она лишь уходит глубже и управляет человеком из-за кулис.')"><span>◈</span> Потому что Тень можно просто вычеркнуть усилием воли</div>
+<div class="opt" onclick="wrong(this,'h3','Юнг считал, что без осознания Тени человек видит лишь иллюзию.')"><span>◈</span> Потому что она мешает мыслить строго логически</div>
+<p class="hint" id="h3"></p>
+</div>
+<div class="scr" id="s5">
+<div class="sym">✦ IV / V ✦</div>
+<span class="tag">Ступень IV • Язык бессознательного</span>
+<h2>Как невидимое обретает форму</h2>
+<p>Выходя наружу, Тень не говорит словами — Юнг писал, что глубины души общаются с нами на особом языке. Как невидимое внутри человека превращается в то, что можно увидеть глазами?</p>
+<div class="opt" onclick="wrong(this,'h4','Сухие формулы принадлежат сознанию, а не глубинам бессознательного.')"><span>◈</span> Через прямые логические определения и точные схемы</div>
+<div class="opt" onclick="go(6)"><span>◈</span> Оно воплощается в снах, мифах и символах — загадочных образах, каждый из которых хранит свой тайный шифр</div>
+<div class="opt" onclick="wrong(this,'h4','Повседневные маски скрывают глубину, а не проявляют её.')"><span>◈</span> Через привычные бытовые роли и внешние ритуалы</div>
+<p class="hint" id="h4"></p>
+</div>
+<div class="scr" id="s6">
+<div class="sym">✦ V / V ✦</div>
+<span class="tag">Ступень V • Триптих бессознательного</span>
+<h2>Кто перенёс эти образы на холст?</h2>
+<p>За четыре века до Юнга один мастер Северного Возрождения собрал эти сны, символы и человеческую Тень на створках своих триптихов — превратив тайные страсти и страхи в сложнейший визуальный шифр. Кто этот художник?</p>
+<div class="opt" onclick="wrong(this,'h5','Питер Брейгель писал народные притчи и зиму, но главным мистиком бессознательного был его предшественник.')"><span>◈</span> Питер Брейгель Старший</div>
+<div class="opt" onclick="wrong(this,'h5','Ян ван Эйк — гений нидерландского реализма, но речь о великом визионере и мистике.')"><span>◈</span> Ян ван Эйк</div>
+<div class="opt" onclick="go(7)"><span>◈</span> Иероним Босх</div>
+<p class="hint" id="h5"></p>
+</div>
+<div class="scr" id="s7">
+<div class="sym">❄ 🗝 ❄</div>
+<span class="tag">Портал открыт • С Новым 2027 годом!</span>
+<h1>Круг замкнулся, Толтек!</h1>
+<p style="margin-bottom:14px">В полотнах Босха вся эта философия и символы Тени воплощены вживую. Чтобы не просто мельком видеть фрагменты его картин, а <strong>детально разобрать каждый образ, сюжет и тайный смысл</strong>, тебя пригласили изучить их на экскурсии:</p>
+<div class="card">
+<div class="clabel">Новогодний подарок • Выставка + Экскурсия</div>
+<div class="ctitle">«Босх, Дюрер, Данте. Тайны земных наслаждений»</div>
+<div class="cinfo"><strong>Где:</strong> Галерея Vekarta (ул. Большая Якиманка, 26)<br><strong>Когда:</strong> Суббота, 2 января в 16:30<br><strong>В программе:</strong> Детальный разбор символов Босха, гравюр Дюрера и кругов Данте с экскурсоводом</div>
+</div>
+<div class="btn" onclick="actTicket()">Принять приглашение</div>
+</div>
+</div>
+<script>
+function go(n){var s=document.querySelectorAll('.scr');for(var i=0;i<s.length;i++)s[i].classList.remove('act');document.getElementById('s'+n).classList.add('act')}
+function wrong(b,id,m){b.classList.add('err');document.getElementById(id).textContent=m;setTimeout(function(){b.classList.remove('err')},450)}
+function actTicket(){alert('Приглашение активировано! Билеты на 2 января (16:30) ждут у твоего проводника ♥')}
+function copyUrl(b){navigator.clipboard.writeText(window.location.href);b.textContent='Ссылка скопирована ✓'}
+</script>
+</body>
+</html>
